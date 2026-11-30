@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Gamefun/Gamefun.vcxproj" Id="42ebe0d8-cd26-4225-a98a-35bf54b14517" />
+</Solution>
